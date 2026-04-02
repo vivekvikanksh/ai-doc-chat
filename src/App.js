@@ -78,10 +78,11 @@ function App() {
       {/* Upload Section */}
       <div className="w-full max-w-4xl p-4 flex gap-3">
         <input
-          type="file"
-          onChange={(e) => setFile(e.target.files[0])}
-          className="flex-1 bg-gray-800 p-2 rounded"
-        />
+  type="file"
+  accept=".pdf,application/pdf" 
+  onChange={(e) => setFile(e.target.files[0])}
+  className="flex-1 bg-gray-800 p-2 rounded"
+/>
         <button
           onClick={uploadFile}
           className="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 transition"
